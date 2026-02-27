@@ -1,0 +1,33 @@
+Rule 1: The "Euphoria Edge" – Maximize Momentum in Extreme Greed
+
+Finding: Your performance peaks during Extreme Greed phases,
+ boasting the highest win rate ($89.17\%$) and the highest
+  average PnL per trade ($\$130.21$).
+
+  Actionable Rule: When the Fear & Greed Index exceeds 75 
+  (Extreme Greed), shift from "scalping" to "trend-following."
+   Increase your individual position sizes by $15-20 and 
+   use wider trailing stop-losses.
+
+   Why: The data suggests that in this market state, your strategy
+    successfully captures strong momentum that is unlikely to revert
+     quickly, allowing you to "let winners run" with a very high 
+     probability of success.
+
+ Rule 2: The "Fear Transition" – High Volume in Fear; Defensive in Extreme Fear
+
+     Finding: Fear is your "bread and butter" zone, generating the highest total 
+     Net PnL ($\$3.31M$) with high frequency. However, once the market shifts to 
+     Extreme Fear, your win rate drops significantly (from $87 down to $76) 
+     and your average PnL per trade crashes by nearly $37.
+
+     Actionable Rule: Maintain your high trade frequency when the index is between
+      26 and 45 (Fear) to capture the bulk of your profits. However, if the index 
+      dips below 25 (Extreme Fear), immediately reduce your trade frequency and cut
+       your position sizes by half.
+
+       Why: Your strategy thrives on the moderate volatility of "Fear," but struggles
+        with the "falling knife" or capitulation scenarios found in "Extreme Fear." 
+        Scaling down during extreme panic will protect the significant profits you
+         accumulate during standard fear cycles.
+
